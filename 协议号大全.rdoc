@@ -120,18 +120,18 @@
 118	STP	计划传输协议  
 119	SRP	SpectraLink无线协议  
 120	UTI	UTI  
-121	SMP	简单邮件协议
-122	SM	SM
-123	PTP	性能透明协议
-124	ISIS	Over IPv4
-125	FIRE	
-126	CRTP	Combat无线传输协议
-127	CRUDP	Combat无线用户数据报
-128	SSCOPMCE	
-129	IPLT	
-130	SPS	安全数据包防护
-131	PIPE	IP中的专用IP封装
-132	SCTP	流控制传输协议
-133	FC	光纤通道
-134-254		未分配
-255		保留
+121	SMP	简单邮件协议  
+122	SM	SM  
+123	PTP	性能透明协议  
+124	ISIS	Over IPv4  
+125	FIRE	  
+126	CRTP	Combat无线传输协议  
+127	CRUDP	Combat无线用户数据报  
+128	SSCOPMCE	  
+129	IPLT	  
+130	SPS	安全数据包防护  
+131	PIPE	IP中的专用IP封装  
+132	SCTP	流控制传输协议  
+133	FC	光纤通道  
+134-254		未分配  
+255		保留  
